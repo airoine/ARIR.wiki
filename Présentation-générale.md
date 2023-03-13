@@ -1,4 +1,3 @@
-Présentation générale
 
 ARIR, Application de Réservation et d’Inscription à des Ressources, est une application web. Elle met à disposition des utilisateurs des calendriers permettant la réservation de ressources (réservation de véhicules, de salles, de matériel, etc.) mais également la possibilité de s’inscrire à des activités (séances de sport, événements, covoiturage, etc.).
 
