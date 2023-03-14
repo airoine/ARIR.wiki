@@ -13,3 +13,4 @@ Modifiez les droits sur les fichiers de l’application
 L’application a besoin d’écrire dans le répertoire arir/require/conf
 
 Connectez-vous ensuite sur l’url du répertoire : localhost/arir. Vous aurez cette vision :
+
